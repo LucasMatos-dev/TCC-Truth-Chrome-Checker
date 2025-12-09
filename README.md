@@ -47,19 +47,23 @@ privacidade e agilidade.
 ## Como Usar
 
 1.  Clone este repositório:
-    `bash     git clone https://github.com/lucas-twygz/TCC-Truth-Chrome-Checker.git`
+    ```bash
+    git clone https://github.com/LucasMatos-dev/TCC-Truth-Chrome-Checker.git
+    ```
 
-2.  Navegue até o diretório do projeto:
-    `bash     cd TCC-Truth-Chrome-Checker`
+2. Navegue até o diretório do projeto:
+   ```bash
+    cd TCC-Truth-Chrome-Checker
+    ```
 
-3.  Carregue a extensão no Chrome (ou navegador baseado em Chromium):
+4.  Carregue a extensão no Chrome (ou navegador baseado em Chromium):
 
     -   Acesse `chrome://extensions/`
     -   Ative o `Modo de desenvolvedor`.
     -   Clique em `Carregar sem compactação`.
     -   Selecione a pasta `extension` que contém o `manifest.json`.
 
-4.  **Configure as chaves de API:**
+5.  **Configure as chaves de API:**
 
     -   Clique no ícone da extensão.
     -   Vá para **Configurações**.
@@ -69,7 +73,7 @@ privacidade e agilidade.
         -   **ID do Mecanismo de Pesquisa**
     -   Clique em "Salvar Configurações".
 
-5.  Navegue até uma notícia e clique em "Analisar Página Atual".
+6.  Navegue até uma notícia e clique em "Analisar Página Atual".
 
 ## Estrutura do Projeto
 
